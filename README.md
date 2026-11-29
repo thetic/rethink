@@ -32,6 +32,7 @@ the second one is the model it is sold as.
 | 2REF11EIDA\_\_4 | LF28H8330S, Standard-Depth 4-Door French Door Refrigerator   | 🫤 preliminary support                                                                      |
 | 2REF11EIDG\_\_4 | LRFXC2606S / LRFXS3106S, 3-Door French Door Refrigerator     | 👍 setpoints, Ice Plus, Sabbath, Smart Learner, filters, water use                          |
 | 2RES1VE61NFA2   | GSJV70PZTE, Side by Side Refrigerator                        | 🫤 preliminary support                                                                      |
+| 2RES1VE61PFA2   | GC-L257SLP (two-door)                                        | 👍 setpoints, doors, Express Cool/Freeze, water filter, Smart Learner (read-only)           |
 | 2REB1GLVB1\_\_2 | GSB470BASZ, American Style Side by Side Refrigerator         | 🫤 preliminary support                                                                      |
 | 2REBGLUB_2P\_\_ | GBBSJ2CCEP, Bottom Freezer Refrigerator                      | 👍 setpoints, modes, door usage, energy                                                     |
 | 2RES1VE600FWC   | GA-B509CMUM                                                  | 🫤 preliminary support                                                                      |
@@ -48,8 +49,10 @@ the second one is the model it is sold as.
 | ------------------------------------------------ | ------------------------------------------------ | ---------------------------- |
 | WTDN3 (ThinQ1)                                   | F2J7HG1W, Washing Machine                        | 👍 mostly working            |
 | Y_V8_Y\_\_\_W.B32QEUK                            | FSR7A04PG, Front-Loading Washing Machine         | 👍 mostly working            |
+| Y_V8_Y\_\_\_W.B_2QEUK                            | F2WR709S2W, Front-Loading Washing Machine        | 🫤 preliminary support       |
 | F_V7_Y\_\_\_W.B_2QEUK                            | F4WV508S2E, Front-Loading Washing Machine        | 🫤 preliminary support       |
 | F_V8_Y\_\_\_W.B_2QEUK                            | F4WV709P1E, Front-Loading Washing Machine        | 🫤 preliminary support       |
+| F_V3_Y\_\_\_W.B_2QEUK                            | F82AV35WHS, Front-Loading Washing Machine        | 👍 mostly working            |
 | F_V\_\_Y\_\_\_W.B_2QEUK                          | TW4V9RW9W                                        | 🫤 preliminary support       |
 | F_V\_\_Y\_\_\_W.B\_\_QEUK                        | WV9-1609B, Front-Load Washing Machine            | 🫤 preliminary support       |
 | F_VB_Y\_\_\_W.B_2QEUK                            | F4WV710ATR, Front-Loading Washing Machine        | 🫤 preliminary support       |
@@ -63,13 +66,16 @@ the second one is the model it is sold as.
 | F3L2CYU\_\_                                      | WM3900HBA, Front-Load Washing Machine            | 👍 mostly working            |
 | F3P2CYVAT\_\_                                    | WM3600HWA Front-Load Washing Machine             | 🫤 preliminary support       |
 | F3P2CYUBE\_\_                                    | WM4000HWA, Front-Load Washing Machine            | 👍 full local control        |
+| F3P2CYUBW\_\_                                    | WM3850HVA, Front-Load Washing Machine            | 👍 full local control        |
 | F3L7CYK5W_US_WIFI                                | (model name unknown), Front-Load Washing Machine | 👍 mostly working            |
 | F3P3CYK2\_                                       | WM4200HBA, Front-Load Washing Machine            | 👍 mostly working            |
 | F_V\_\_F\_\_\_W.B_1QEUK, F_VA_F\_\_\_W.B\_\_QEUK | FV1413H2B / FV1413H2BA, Washing Machine          | 👍 mostly working            |
+| F_V\_\_F\_\_\_W.B\_\_QEUK                        | CV9011EC4, Smart Washer/Dryer 11 kg              | 🫤 preliminary support       |
 | FAFXU25006                                       | WM5800HVA, Front-Load Washing Machine            | 👍 mostly working, read-only |
 | F_VB_F\_\_\_W.B_2QEUK                            | CV74J7S2QA, Washer/Dryer Combo                   | 👍 mostly working            |
 | Y_V8_F\_\_\_W.B_2QEUK                            | W4WR70E61, Washer/Dryer Combo                    | 👍 mostly working            |
 | WTWN3 (ThinQ1)                                   | F4J7TN1W Washing Machine                         | 🫤 preliminary support       |
+| WTWN3H (ThinQ1)                                  | F4J7VY2WD Washing Machine                        | 🫤 preliminary support       |
 
 #### Dryers
 
@@ -84,6 +90,7 @@ the second one is the model it is sold as.
 | RC90U2_WW            | RC9DN9029 Heat Pump Dryer            | 🫤 preliminary support       |
 | RC90V9_WW            | RC91V9EV2Q, Heat Pump Dryer          | 🫤 preliminary support       |
 | RC90V9_AUS           | DVH9-09B, Heat Pump Dryer            | 🫤 preliminary support       |
+| RH90V9_WW            | RC10V9AV2W, Heat Pump Dryer          | 🫤 preliminary support       |
 
 #### WashTowers (combined washer+dryer)
 
@@ -99,6 +106,7 @@ the second one is the model it is sold as.
 | N17         | LDNPQ445S                                         | 👍 mostly working                 |
 | N02         | LDPH7972S                                         | 🫤 preliminary support            |
 | D0211       | DB365TXS / DBC435TSL.AASQEIS, Built-in Dishwasher | 🫤 preliminary support, read-only |
+| D2201       | XD3A15MB, Dishwasher                              | 🫤 preliminary support            |
 | D2211       | XD3A25MB, Dishwasher                              | 🫤 preliminary support, read-only |
 | D30         | LDT54788D                                         | 👍 mostly working, read-only      |
 
@@ -124,10 +132,12 @@ the second one is the model it is sold as.
 
 #### Microwave ovens
 
-| ThinQ model | Appliance                                   | Support                                           |
-| ----------- | ------------------------------------------- | ------------------------------------------------- |
-| WMVEM1825   | MVEM1825D/F, Smart Over-the-Range Microwave | 👍 mostly working                                 |
-| WMVEL2137   | MVEL2033F, Over-the-Range Microwave         | 👍 mostly working, with vent fan and lamp control |
+| ThinQ model | Appliance                                             | Support                                           |
+| ----------- | ----------------------------------------------------- | ------------------------------------------------- |
+| WMVEM1825   | MVEM1825D/F, Smart Over-the-Range Microwave           | 👍 mostly working                                 |
+| WMVEL2137   | MVEL2033F, Over-the-Range Microwave                   | 👍 mostly working, with vent fan and lamp control |
+| WMHES1738   | MHES1738F, Over-the-Range Microwave                   | 👍 mostly working, with vent fan and lamp control |
+| WMVEF1337F  | MVEF1337F, Smart Low Profile Over-the-Range Microwave | 👍 mostly working, with vent fan and lamp control |
 
 #### Stylers
 
